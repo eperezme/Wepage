@@ -89,7 +89,7 @@ function Skills() {
 						loading="lazy"
 						decoding="async"
 						className="width-full d-block height-auto position-relative z-1 rounded-3 border js-build-in-item build-in-slideX-right"
-						src="https://res.cloudinary.com/ssvb4vfq/image/upload/v1797520578/Skills_First_Image_Set.jpg"
+						src="https://res.cloudinary.com/ssvb4vfq/image/upload/c_crop,g_north_west,h_2148,w_3353,x_484,y_69/PXL_20260809_052310280.RAW-01.MP.COVER.jpg"
 						alt=""
 					/>
 					{/* </picture> */}
