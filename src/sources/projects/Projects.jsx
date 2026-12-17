@@ -87,7 +87,7 @@ function Projects() {
 					decoding="async"
 					alt=""
 					aria-hidden="true"
-					src="https://cms.eperezme.com/uploads/BENRETALLAT_0019fa9677.svg"
+					src="https://res.cloudinary.com/ssvb4vfq/image/upload/v1797520561/BENRETALLAT.svg"
 				></img>
 
 				<div className="d-flex position-relative">
@@ -146,7 +146,7 @@ function Projects() {
 											}}
 										>
 											<img
-												src="https://cms.eperezme.com/uploads/BBML_black_5c4f561b3b.svg"
+												src="https://res.cloudinary.com/ssvb4vfq/image/upload/v1797520546/BBML.svg"
 												className="width-full height-auto d-block"
 												alt=""
 											/>
@@ -412,7 +412,7 @@ function Projects() {
 										decoding="async"
 										alt=""
 										aria-hidden="true"
-										src="https://cdn.eperezme.com/upload/w_600,o_webp/https://cms.eperezme.com/uploads/principal_f404945add.png"
+										src="https://res.cloudinary.com/ssvb4vfq/image/upload/v1797520578/principal.png"
 									/>
 									{/* </picture> */}
 								</div>
