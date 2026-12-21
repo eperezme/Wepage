@@ -15,13 +15,14 @@ const Form = () => {
     e.preventDefault();
 
     if (!isFormValid) {
-      const errorMessage = 'Please fill in all fields.'; // Set error message if any field is empty
-      setErrorMessage(errorMessage); // Update the state
-      alert(errorMessage); // Display error message in a popup alert
+      const msg = 'Please fill in all fields.';
+      setErrorMessage(msg);
       return;
     }
 
-    // Replace with your own emailjs service ID, template ID, and public key
+    setErrorMessage('');
+
+    // EmailJS service ID, template ID, and public key
     const serviceId = 'service_5shgyrp';
     const templateId = 'template_06nu5j3';
     const publicKey = 'DQAugBa3VxR7ks47b';
@@ -39,10 +40,12 @@ const Form = () => {
         setEmail('');
         setSubject('');
         setMessage('');
+        setErrorMessage('');
         alert('Email sent successfully!');
       })
       .catch((error) => {
         console.error('Error sending email:', error);
+        setErrorMessage('Failed to send email. Please try again later.');
       });
   };
 
@@ -79,6 +82,12 @@ const Form = () => {
           <textarea className='form-control' value={message} onChange={(e) => setMessage(e.target.value)} placeholder="Enter your message" />
         </label>
       </div>
+
+      {errorMessage && (
+        <p role="alert" className="color-fg-danger mt-2">
+          {errorMessage}
+        </p>
+      )}
 
       <div className="d-flex flex-column flex-md-row mt-3 pb-2 js-build-in-item build-in-fade">
         <button type="submit" className="btn-mktg">Submit</button>

@@ -4,9 +4,6 @@ import Tilt from "../../functions/tilt";
 // CSS
 import "./Experience.css";
 
-// IMG
-import PORTAL from "../../assets/portal.png?w=300;400;500;600;700;800;900;1000;1200;1500;1800;2000&format=webp&as=srcset";
-
 // import ICO_BUILDING from ''
 
 function Experience() {
@@ -54,7 +51,7 @@ function Experience() {
 							<span className="h3-mktg text-accent-primary d-block">
 								Experience{" "}
 							</span>
-							Were I've worked
+							Where I've worked
 						</h2>
 					</div>
 					<img
@@ -87,7 +84,7 @@ function Experience() {
 						<div className="river-mktg js-build-in-trigger d-flex gutter gutter-spacious my-5 my-sm-7 my-md-8 position-relative flex-column-reverse flex-md-items-center flex-md-row flex-column pb-4 pb-md-7">
 							<div
 								className="col-12 py-3 mb-2 js-build-in-item col-sm-10 col-md-6 text-left col-lg-6 build-in-slideX-right"
-								style={{ TransitionDelay: "0ms" }}
+								style={{ transitionDelay: "0ms" }}
 							>
 								<div className="pr-md-4 ml-4">
 									<img
@@ -146,7 +143,7 @@ function Experience() {
 						<div className="river-mktg js-build-in-trigger d-flex gutter gutter-spacious my-5 my-sm-7 my-md-8 position-relative flex-column-reverse flex-md-items-center flex-md-row flex-column pb-4 pb-md-7">
 							<div
 								className="col-12 py-3 mb-2 js-build-in-item col-sm-10 col-md-6 text-left col-lg-6 build-in-slideX-right"
-								style={{ TransitionDelay: "0ms" }}
+								style={{ transitionDelay: "0ms" }}
 							>
 								<div className="pr-md-4">
 									<h2 className="color-fg-default mb-3 f2-mktg color-fg-muted">
@@ -254,7 +251,7 @@ function Experience() {
 				<div className="position-relative z-1 js-build-in-trigger mb-3 mb-md-5">
 					<Tilt>
 						<card-skew
-							class="overflow-hidden rounded-3 mb-3 mb-md-5"
+							className="overflow-hidden rounded-3 mb-3 mb-md-5"
 							data-catalyst
 							data-perspective="700"
 							style={{
@@ -269,7 +266,7 @@ function Experience() {
 								<div className="d-md-flex flex-column flex-1 p-5 p-sm-6 py-lg-8 pl-lg-8 pr-lg-12 col-md-6 flex-justify-between">
 									<p className="f2-mktg text-medium color-fg-muted mb-4">
 										<em>Phylogenetics and evolution </em>
-										work as my final degree project about the spieces complex of
+										work as my final degree project about the species complex of
 										the genus <em>Salmo trutta</em>
 									</p>
 									<div className="">
@@ -334,12 +331,12 @@ function Experience() {
 					</Tilt>
 				</div>
 				{/* Verical Cards */}
-				<div className="d-flex flex-column flex-md-row gutter js-build-in-trigger">
+				<div className="equal-height-cards mb-3 mb-md-5 js-build-in-trigger">
 					{/* Left Card */}
-					<div className="col-md-6 d-flex">
-						<Tilt>
+					<div className="equal-height-card-col">
+						<Tilt className="d-flex flex-column flex-1 width-full">
 							<card-skew
-								class="height-full overflow-hidden rounded-3 mb-3 mb-md-5"
+								className="d-flex flex-column flex-1 overflow-hidden rounded-3"
 								data-catalyst
 								data-perspective="700"
 								style={{
@@ -348,14 +345,14 @@ function Experience() {
 								}}
 							>
 								<div
-									className="feature-card-mktg d-md-flex rounded-3 color-bg-subtle border position-relative flex-justify-between z-1 height-full flex-column"
+									className="feature-card-mktg d-flex flex-1 rounded-3 color-bg-subtle border position-relative flex-justify-start z-1 flex-column"
 									data-target="card-skew.bounding"
 								>
-									<div className="d-md-flex flex-column flex-1 p-5 p-sm-6 py-lg-8 pl-lg-8 pr-lg-12 flex-justify-start">
+									<div className="d-md-flex flex-column p-5 p-sm-6 pt-lg-8 pb-4 pb-lg-5 pl-lg-8 pr-lg-12 flex-justify-start">
 										<p className="f2-mktg text-medium color-fg-muted mb-4">
 											{" "}
 											I started creating <em>Latex reports </em>
-											for my university projects because I though they were more
+											for my university projects because I thought they were more
 											pretty and I ended up learning and enjoying LaTeX a lot.
 											<br />
 											Here you can find some of the reports I've made using
@@ -402,10 +399,10 @@ function Experience() {
 						</Tilt>
 					</div>
 					{/* Right Card */}
-					<div className="col-md-6 d-flex">
-						<Tilt>
+					<div className="equal-height-card-col">
+						<Tilt className="d-flex flex-column flex-1 width-full">
 							<card-skew
-								class="height-full overflow-hidden rounded-3 mb-3 mb-md-5"
+								className="d-flex flex-column flex-1 overflow-hidden rounded-3"
 								data-catalyst
 								data-perspective="700"
 								style={{
@@ -414,10 +411,10 @@ function Experience() {
 								}}
 							>
 								<div
-									className="feature-card-mktg d-md-flex rounded-3 color-bg-subtle border position-relative flex-justify-between z-1 height-full flex-column"
+									className="feature-card-mktg d-flex flex-1 rounded-3 color-bg-subtle border position-relative flex-justify-start z-1 flex-column"
 									data-target="card-skew.bounding"
 								>
-									<div className="d-md-flex flex-column flex-1 p-5 p-sm-6 py-lg-8 pl-lg-8 pr-lg-12 flex-justify-start">
+									<div className="d-md-flex flex-column p-5 p-sm-6 pt-lg-8 pb-4 pb-lg-5 pl-lg-8 pr-lg-12 flex-justify-start">
 										<p className="f2-mktg text-medium color-fg-muted mb-4">
 											<em>Data Visualization and analysis</em>
 											<br />

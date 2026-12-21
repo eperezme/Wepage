@@ -25,7 +25,7 @@ const Typewriter = ({ text, typingDelay = 100, deletingDelay = 50 }) => {
 
     timer = setTimeout(handleTyping, typingSpeed);
     return () => clearTimeout(timer);
-  }, [displayText, isDeleting, loopNum]);
+  }, [displayText, isDeleting, loopNum, text, typingDelay, deletingDelay, typingSpeed]);
 
   return (
     <span className={`typewriter color-${loopNum % 3}`}>{displayText}</span>

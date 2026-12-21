@@ -16,7 +16,7 @@ The project has the following structure:
   - `main.jsx`: This is the entry point for the application.
   - `assets/`: This directory contains various assets used in the project, such as SVGs and CSS files.
   - `functions/`: This directory contains various utility functions used throughout the project.
-- `public/`: This directory contains public assets that are served directly by the server.
+  - `sources/`: This directory contains the page section components.
 - `.github/workflows/`: This directory contains GitHub Actions workflows for deploying the application.
 - `vite.config.js`: This is the configuration file for Vite, which is used for building and serving the application.
 
@@ -26,7 +26,7 @@ To get started with development:
 
 1. Clone the repository.
 2. Run `npm install` to install dependencies.
-3. Run `npm start` to start the development server.
+3. Run `npm run dev` to start the development server.
 
 ## Deployment
 
@@ -38,5 +38,5 @@ Contributions are welcome! Please open an issue or submit a pull request.
 
 ## License
 
-This project is licensed under the MIT License.
+No license file is currently specified in this repository.
 
