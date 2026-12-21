@@ -175,7 +175,14 @@ function Skills() {
 											/>
 											{/* </picture> */}
 										</div>
-										<div className='js-build-in-item build-in-slideX-right overflow-hidden rounded-3 position-absolute right-3 bottom-3 bottom-sm-0 z-1 d-md-none style={{bottom: "-300px", right: "-200px", transitionDelay: "300ms",}} '>
+										<div
+											className="js-build-in-item build-in-slideX-right overflow-hidden rounded-3 position-absolute right-3 bottom-3 bottom-sm-0 z-1 d-md-none"
+											style={{
+												bottom: "-300px",
+												right: "-200px",
+												transitionDelay: "300ms",
+											}}
+										>
 											<img
 												alt=""
 												aria-hidden="true"
@@ -220,7 +227,7 @@ function Skills() {
 				<div className="position-relative z-1 mb-md-5">
 					<Tilt className="overflow-hidden">
 						<card-skew
-							class="overflow-hidden rounded-3 mb-3 mb-md-5"
+							className="overflow-hidden rounded-3 mb-3 mb-md-5"
 							data-catalyst
 							data-perspective="700"
 						>
@@ -247,17 +254,17 @@ function Skills() {
 					</Tilt>
 				</div>
 				{/* VERTICAL CARDS */}
-				<div className="d-flex flex-column flex-md-row gutter js-build-in-trigger">
+				<div className="equal-height-cards mb-3 mb-md-5 js-build-in-trigger">
 					{/* C1 */}
-					<div className="col-md-6 d-flex">
-						<Tilt>
+					<div className="equal-height-card-col">
+						<Tilt className="d-flex flex-column flex-1 width-full">
 							<card-skew
-								class="overflow-hidden rounded-3 mb-3 mb-md-5"
+								className="d-flex flex-column flex-1 overflow-hidden rounded-3"
 								data-catalyst
 								data-perspective="700"
 							>
 								<div
-									className="feature-card-mktg d-md-flex rounded-3 color-bg-subtle border position-relative flex-justify-between z-1 height-full flex-column"
+									className="feature-card-mktg d-flex flex-1 rounded-3 color-bg-subtle border position-relative flex-justify-between z-1 flex-column"
 									data-target="card-skew.bounding"
 								>
 									<div className="d-md-flex flex-column flex-1 p-5 p-sm-6 py-lg-8 pl-lg-8 pr-lg-12 flex-justify-start">
@@ -293,15 +300,15 @@ function Skills() {
 						</Tilt>
 					</div>
 					{/* C2 */}
-					<div className="col-md-6 d-flex">
-						<Tilt>
+					<div className="equal-height-card-col">
+						<Tilt className="d-flex flex-column flex-1 width-full">
 							<card-skew
-								class="overflow-hidden rounded-3 mb-3 mb-md-5"
+								className="d-flex flex-column flex-1 overflow-hidden rounded-3"
 								data-catalyst
 								data-perspective="700"
 							>
 								<div
-									className="feature-card-mktg d-md-flex rounded-3 color-bg-subtle border position-relative flex-justify-between z-1 height-full flex-column"
+									className="feature-card-mktg d-flex flex-1 rounded-3 color-bg-subtle border position-relative flex-justify-between z-1 flex-column"
 									data-target="card-skew.bounding"
 								>
 									<div className="d-md-flex flex-column flex-1 p-5 p-sm-6 py-lg-8 pl-lg-8 pr-lg-12 flex-justify-start">

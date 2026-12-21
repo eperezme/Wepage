@@ -67,7 +67,7 @@ function Projects() {
 						width="502"
 						height="735"
 						className="overflow animation-rotate position-absolute height-auto d-none d-md-block col-5 events-none js-build-in-item build-in-fade"
-						style={{ top: "-9%", right: "-12%", transitionDelay: "1000ms!" }}
+						style={{ top: "-9%", right: "-12%", transitionDelay: "1000ms" }}
 						loading="lazy"
 						decoding="async"
 						src="https://github.githubassets.com/assets/shape-3-9e542b5c31b8.svg"
@@ -158,8 +158,6 @@ function Projects() {
 											height="1000"
 											className="position-absolute d-none d-md-block events-none js-build-in-item build-in-fade"
 											style={{
-												bottom: "var(--mouse-y)",
-												right: "var(--mouse-x)",
 												transitionDelay: "200ms",
 											}}
 											loading="lazy"
@@ -193,17 +191,17 @@ function Projects() {
 				</div>
 
 				{/* CARDS */}
-				<div className="d-flex flex-column flex-md-row gutter js-build-in-trigger mb-3 mb-md-5">
+				<div className="equal-height-cards mb-3 mb-md-5 js-build-in-trigger">
 					{/* Left Card */}
-					<div className="position-relative z-1 col-md-6 d-flex">
-						<Tilt>
+					<div className="position-relative z-1 equal-height-card-col">
+						<Tilt className="d-flex flex-column flex-1 width-full">
 							<card-skew
-								class="overflow-hidden rounded-3 mb-3 mb-md-5"
+								className="d-flex flex-column flex-1 overflow-hidden rounded-3"
 								data-catalyst
 								data-perspective="700"
 							>
 								<div
-									className="feature-card-mktg d-md-flex rounded-3 color-bg-subtle border position-relative flex-justify-between z-1 height-full flex-column"
+									className="feature-card-mktg d-flex flex-1 rounded-3 color-bg-subtle border position-relative flex-justify-between z-1 flex-column"
 									data-target="card-skew.bounding"
 								>
 									<div className="d-md-flex flex-column flex-1 p-5 p-sm-6 py-lg-8 pl-lg-8 pr-lg-12 flex-justify-start">
@@ -246,7 +244,7 @@ function Projects() {
 										{/* <picture> */}
 										{/* <source srcSet={PORTAL} type='image/webp'/> */}
 										<img
-											className="width-full d-block height-auto js-build-in-item build-in-scale-up rounded-bottom-img"
+											className="width-full d-block height-auto js-build-in-item build-in-scale-fade rounded-bottom-img"
 											loading="lazy"
 											decoding="async"
 											alt=""
@@ -265,10 +263,10 @@ function Projects() {
 					</div>
 
 					{/* Right Card */}
-					<div className="col-md-6 d-flex">
-						<Tilt>
+					<div className="equal-height-card-col">
+						<Tilt className="d-flex flex-column flex-1 width-full">
 							<card-skew
-								class="overflow-hidden rounded-3 mb-3 mb-md-5"
+								className="d-flex flex-column flex-1 overflow-hidden rounded-3"
 								data-catalyst
 								data-perspective="700"
 								style={{
@@ -277,7 +275,7 @@ function Projects() {
 								}}
 							>
 								<div
-									className="feature-card-mktg d-md-flex rounded-3 color-bg-subtle border position-relative flex-justify-between z-1 height-full flex-column"
+									className="feature-card-mktg d-flex flex-1 rounded-3 color-bg-subtle border position-relative flex-justify-between z-1 flex-column"
 									data-target="card-skew.bounding"
 								>
 									<div className="d-md-flex flex-column flex-1 p-5 p-sm-6 py-lg-8 pl-lg-8 pr-lg-12 flex-justify-start">
@@ -329,7 +327,7 @@ function Projects() {
 										{/* <picture> */}
 										{/* <source srcSet={PORTAL} type='image/webp'/> */}
 										<img
-											className="width-full d-block height-auto js-build-in-item build-in-scale-up rounded-bottom-img"
+											className="width-full d-block height-auto js-build-in-item build-in-scale-fade rounded-bottom-img"
 											loading="lazy"
 											decoding="async"
 											alt=""
@@ -351,12 +349,9 @@ function Projects() {
 				{/* Horizontal Card */}
 				<Tilt>
 					<card-skew
-						class="overflow-hidden rounded-3 mb-3 mb-md-5"
+						className="overflow-hidden rounded-3 mb-3 mb-md-5"
 						data-catalyst
 						data-perspective="700"
-						data-tilt
-						data-tilt-max="1.5"
-						data-tilt-perspective="500"
 					>
 						<div
 							className="feature-card-mktg d-md-flex rounded-3 color-bg-subtle border position-relative flex-justify-between z-1 height-full flex-row"
@@ -375,7 +370,7 @@ function Projects() {
 									{/* [ ] Link */}
 									<a
 										className="link-mktg text-semibold color-fg-default py-1 f3-mktg"
-										href="https://github.com/eperezme/Wepage.git"
+										href="https://github.com/eperezme/Wepage"
 									>
 										Source Code{" "}
 										<svg

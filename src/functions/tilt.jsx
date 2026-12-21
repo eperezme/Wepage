@@ -6,7 +6,14 @@ function Tilt(props) {
   const tilt = useRef(null);
 
   useEffect(() => {
-    VanillaTilt.init(tilt.current, options);
+    const node = tilt.current;
+    if (!node) return;
+    VanillaTilt.init(node, options);
+    return () => {
+      if (node.vanillaTilt) {
+        node.vanillaTilt.destroy();
+      }
+    };
   }, [options]);
 
   return <div ref={tilt} {...rest} />;

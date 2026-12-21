@@ -1,6 +1,5 @@
 import React from "react";
 import Typewriter from "../../functions/typewrite.jsx";
-import Tilt from "../../functions/tilt.jsx";
 
 // IMAGES
 import IMG1 from "../../assets/principal.png?w=300;400;500;600;700;800;900;1000;1200;1500;1800;2000&format=webp&as=srcset";
@@ -111,7 +110,7 @@ const Header = () => {
 									{/* [x] href to contact me section*/}
 									<a
 										href="#contact"
-										className="btn-mktg home-campaing-enterprise btn-muted-mktg"
+										className="btn-mktg home-campaign-enterprise btn-muted-mktg"
 										data-test-selector="start-trial-button"
 									>
 										Contact Me

@@ -78,4 +78,9 @@
   box-shadow: #bc8cff 0 0 0 1px inset;
 }
 
+.gradient-border-mktg {
+  border: 1px solid var(--mktg-accent-primary, #9867f0);
+  border-radius: 2em;
+}
+
 

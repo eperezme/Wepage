@@ -165,6 +165,31 @@ auto-complete, details-dialog, details-menu, file-attachment, filter-input, remo
   
 }
 
+/* Equal-height side-by-side card rows */
+.equal-height-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .equal-height-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.equal-height-cards > .equal-height-card-col,
+.equal-height-cards > .equal-height-card-col > div,
+.equal-height-cards > .equal-height-card-col > div > card-skew,
+.equal-height-cards > .equal-height-card-col > div > card-skew > .feature-card-mktg {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
+  height: 100% !important;
+  width: 100% !important;
+  min-height: 0;
+}
+
 /*
 .flex-1{
   flex: 1 !important;

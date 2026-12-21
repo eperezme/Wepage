@@ -1,8 +1,7 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 
 const BuildInAnimation = () => {
   const r = "build-in-animate";
-  const n = "build-in-reduced";
   const o = 30;
   const a = 0;
   const l = 0;
@@ -42,23 +41,7 @@ const BuildInAnimation = () => {
     };
   }, [a, o, l, r]);
 
-  const isReducedMotion = (element) => {
-    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const buildNonDecorative = element.getAttribute("data-build-non-decorative") || "false";
-    return prefersReducedMotion.matches && buildNonDecorative === "false";
-  };
-
-  const addClasses = (element) => {
-    element.classList.add(n);
-    element.classList.add(r);
-    const items = element.querySelectorAll(".js-build-in-item, .js-type-in-item");
-    items.forEach((item) => {
-      item.classList.add(n);
-      item.classList.add(r);
-    });
-  };
-
-  return null; // or return any JSX if needed
+  return null;
 };
 
 export default BuildInAnimation;
